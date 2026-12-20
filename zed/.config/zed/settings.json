@@ -22,7 +22,7 @@
       "args": [],
       "projects": [
         {
-          "paths": ["/home/chaney/Projects/ApproachingAI/ataas-works/./"]
+          "paths": ["/home/chaney/Projects/iself/ReNotes/"]
         }
       ]
     }
@@ -40,7 +40,7 @@
     "show": "auto"
   },
   "use_on_type_format": false,
-  "disable_ai": true,
+  "disable_ai": false,
   "project_panel": {
     "dock": "left"
   },
@@ -52,6 +52,9 @@
     "dock": "left"
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": []
